@@ -1,0 +1,16 @@
+.header{
+  background-color: lightskyblue;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  margin: 5px;
+  justify-content: space-between;
+}
+
+.button{
+  background-color: palegreen ;
+}
+
+.logo{
+  text-decoration: underline;
+}
